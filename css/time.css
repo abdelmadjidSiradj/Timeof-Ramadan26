@@ -1,0 +1,76 @@
+
+#container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(34, 34, 34);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+    gap: 20px;
+    text-align: center;
+}
+#time{
+    text-align: center;
+    color: goldenrod;
+    font-size: 40px;
+    background-color: black;
+    padding: 30px;
+    border-radius: 10px 20px 30px ;
+    border: 5px solid goldenrod;
+
+}
+#time:hover{
+    background-color: goldenrod;
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+    box-shadow: goldenrod 0px 0px 10px 5px;
+    transform: scale(1.05);
+    transition: all 0.3s;
+   
+    
+}
+#timeRamadan{
+    text-align: center;
+    margin-top: 50px;
+    padding: 20px;
+    
+
+}
+#timeRamadan button{
+    
+    padding: 10px 20px;
+    font-size: 20px;
+    border-radius: 10px;
+    box-shadow: goldenrod 0px 0px 10px 5px;
+    cursor: pointer;
+}
+#timeRamadan button:hover{
+    background-color: goldenrod;
+    color: rgb(255, 255, 255);
+    transform: scale(1.5);
+    transition: all 0.3s;
+    gap:100px;
+}
+#display{
+    color: goldenrod;
+    font-size: 30px;
+    margin: 20px;
+    border: 3px solid goldenrod;
+    padding: 20px 30px 40px 30px;
+    border-radius: 10px 20px 30px ;
+    background-color: black;
+    
+
+
+
+}
+#display:hover{
+    background-color: goldenrod;
+    color:  rgb(255, 255, 255) ;
+    cursor: pointer;
+    box-shadow: goldenrod 0px 0px 10px 5px;
+    transform: scale(1.05);
+    transition: all 0.3s;
+
+}
